@@ -104,6 +104,7 @@
 ## CLI Tools
 
 * [daxaur/openpaw](https://github.com/daxaur/openpaw) - Open-source CLI tool (`npx pawmode`) that turns Claude Code into a personal assistant with 38 skills. No daemon, no cloud, MIT licensed.
+* [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - Five installable clinical, nutrition, and maternal `SKILL.md` skills plus a zero-auth read-only Remote MCP server (`https://healthvietnam.com/mcp`, 12 tools) covering 60 clinical calculators, 52 health quizzes, and 134,700+ Vietnam medical facilities (CC-BY-4.0 skills/docs, Zero-PHI).
 
 ## Multi-agent tools
 
